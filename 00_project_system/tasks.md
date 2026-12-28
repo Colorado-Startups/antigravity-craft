@@ -39,4 +39,4 @@ flowchart LR
 | --- | --- | --- |
 | `2026-12-27` | Repository, Board #67 & Ruleset (`PR #2`) | Public `Colorado-Startups/antigravity-craft` created; ruleset `#30667345` (`ci / ci-ok`, `voice-check`, `secret scan`, `DCO`) active; Project Board #67 live with 14 mini-plan cards; Discussions `#3` to `#6`; Issues `#7` to `#10` |
 | `2026-12-27` | Hooks, Gates & Graviton Upland Governance (`PR #11`, `5f38c03`) | Renamed `pm-*` hooks to `ac-*`, added `check_repo_integrity.py`, templates, `cloud-test.yml`, and aligned Graviton Upland *(formerly Aero Plateau)* links |
-| `2026-12-27` | Vision, Challenges & Visual Wiki (`PR #12`) | Shipped 5 `01_vision/` docs, `02_challenges/` (`CH-01` to `CH-10`, 5 headings each), and 8 visual `wiki/` pages |
+| `2026-12-27` | Vision, Challenges & Visual Wiki (`PR #15`) | Shipped 5 `01_vision/` docs, `02_challenges/` (`CH-01` to `CH-10`, 5 headings each), and 8 visual `wiki/` pages |
