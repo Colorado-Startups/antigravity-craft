@@ -16,9 +16,9 @@ flowchart TB
 
 | Surface | Link | What lives there |
 | --- | --- | --- |
-| **Project Board** | [Project #67 ("Antigravity Craft")](https://github.com/orgs/Colorado-Startups/projects/67) | 14 session-sized mini-plans for features, hardware starters, 3D viewer, and research (`Ideas`, `Next`, `Doing`, `Done`) |
+| **Project Board** | [Project #67 ("Antigravity Craft")](https://github.com/orgs/Colorado-Startups/projects/67) | 15 session-sized mini-plans for features, hardware starters, 3D viewer, and research (`Ideas`, `Next`, `Doing`, `Done`) |
 | **GitHub Discussions** | [Discussions (#3 to #6)](https://github.com/Colorado-Startups/antigravity-craft/discussions) | Architecture debates, global research watch, null-test logs, and sci-fi concepts |
-| **GitHub Issues** | [Issues (#7 to #10)](https://github.com/Colorado-Startups/antigravity-craft/issues) | Bounded bugs, fact corrections, and quick fixes only (off-board) |
+| **GitHub Issues** | [Issues (#8 to #10, #14)](https://github.com/Colorado-Startups/antigravity-craft/issues) | Bounded bugs, fact corrections, and quick fixes only (off-board) |
 | **Wiki** | [Wiki](https://github.com/Colorado-Startups/antigravity-craft/wiki) | Visual onboarding, falsifiability standard, research atlas, and grand challenges (mirrored via `wiki.yml`) |
 | **Parent Region** | [Colorado-Startups/graviton-upland](https://github.com/Colorado-Startups/graviton-upland) | Graviton Upland *(formerly Aero Plateau)*, live domain [`aeroplateau.co`](https://aeroplateau.co) |
 
