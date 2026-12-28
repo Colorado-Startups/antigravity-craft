@@ -37,8 +37,8 @@ We keep what operates today strictly separate from what is piloting now, what li
 | Path | Holds |
 | --- | --- |
 | `00_project_system/` | Master plan (`MASTER_PLAN.md`), work ledger (`tasks.md`), and lifecycle (`task_protocol.md`) |
-| `01_vision/` | Architecture, Three Clocks, Falsifiability & Null-Test Standard, Global Research Atlas, Sci-Fi Archive (landing in the next PR off `main`) |
-| `02_challenges/` | Ten Grand Challenges (`CH-01` to `CH-10`) with mandatory Null-Test & Safety Gates (landing in the next PR off `main`) |
+| `01_vision/` | Architecture, Three Clocks, Falsifiability & Null-Test Standard, Global Research Atlas, Sci-Fi Archive |
+| `02_challenges/` | Ten Grand Challenges (`CH-01` to `CH-10`) with mandatory Null-Test & Safety Gates |
 | `04_tools/` | Standard-library voice lint, integrity/ink-floor/CSS-`navy`/CDN/footer/dash checker |
 | `wiki/` | Source Markdown for the GitHub Wiki (mirrored automatically via `.github/workflows/wiki.yml`) |
 | Board #67 | Queued implementation mini-plans for `03_hardware/`, `05_3d_vision/`, and the vendored Three.js `viewer/` |
