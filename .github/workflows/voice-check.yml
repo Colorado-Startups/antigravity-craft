@@ -1,7 +1,7 @@
 name: voice-check
 
 # Deterministic voice gate on changed prose in pull requests.
-# Calls .claude/hooks/pm-check-voice.sh so local hooks and CI share one definition.
+# Calls .claude/hooks/ac-check-voice.sh so local hooks and CI share one definition.
 
 on:
   pull_request:
@@ -32,7 +32,7 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
           set -uo pipefail
-          HOOK=".claude/hooks/pm-check-voice.sh"
+          HOOK=".claude/hooks/ac-check-voice.sh"
           if [ ! -r "$HOOK" ]; then
             echo "Voice hook not found; nothing to check." >> "$GITHUB_STEP_SUMMARY"
             exit 0
@@ -40,8 +40,10 @@ jobs:
 
           if [ -n "${BASE_SHA:-}" ]; then
             range=("$BASE_SHA" HEAD)
-          else
+          elif git rev-parse --verify HEAD~1 >/dev/null 2>&1; then
             range=(HEAD~1 HEAD)
+          else
+            range=("$(git hash-object -t tree /dev/null)" HEAD)
           fi
 
           files=()

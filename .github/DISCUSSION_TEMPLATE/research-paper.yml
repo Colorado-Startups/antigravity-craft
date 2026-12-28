@@ -1,0 +1,16 @@
+title: "[Research] "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Primary Source URL & Date
+      placeholder: https://... (published YYYY-MM-DD)
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Result Summary, Null-Test Audit & Measured Limits
+      description: Separate peer-reviewed measurements from theoretical math, failed replications, or horizon goals. Include systematic error budget notes.
+    validations:
+      required: true

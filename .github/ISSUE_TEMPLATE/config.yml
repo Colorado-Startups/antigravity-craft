@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Feature or improvement mini-plan (Project Board #67)
+    url: https://github.com/orgs/Colorado-Startups/projects/67
+    about: Features, CAD starters, 3D viewer, and research tasks live on Project Board #67. Issues track bounded bugs, fact checks, and quick fixes only.
+  - name: Architecture ideas, null-test logs, or sci-fi concepts (Discussions)
+    url: https://github.com/Colorado-Startups/antigravity-craft/discussions
+    about: Post new architecture ideas, research papers, or build logs in Discussions.
+  - name: Report a security problem or unsafe hardware hazard privately
+    url: https://github.com/Colorado-Startups/antigravity-craft/security/advisories/new
+    about: Use private vulnerability reporting for suspected leaks or unsafe HV/cryo hazards.

@@ -1,15 +1,15 @@
 ## Summary
 
 - What changed and why:
-- Related Project Card or Issue:
+- Related Project Board #67 Card or Issue:
 
-## Honesty & Gate Checklist
+## Honesty, Safety & Gate Checklist
 
-- [ ] Zero em dashes and zero spaced en dashes in changed prose.
-- [ ] Every figure names a verified source or is labeled a goal / horizon target.
-- [ ] Three Clocks kept strictly distinct (Clock 1 operating today, Clock 2 piloting or standing up, Clock 3 5 to 20 year horizon).
-- [ ] `#001970` navy floor preserved in `viewer/` and rendered assets (no pure black, no `#131A33`).
-- [ ] New 3D or CAD assets recorded in `05_3d_vision/provenance.json` with AI-generation disclosure if applicable.
+- [ ] Zero em dashes and zero spaced en dashes across prose, code, YAML, and JSON.
+- [ ] Every figure names a verified dated source or is labeled a goal / horizon target.
+- [ ] Three Clocks kept strictly distinct (Clock 1 operating today, Clock 2 piloting or standing up, Clock 3 5 to 20+ year horizon).
+- [ ] Exotic propulsion claims paired with a conservation-of-momentum audit and null-test protocol.
+- [ ] `#001970` navy floor preserved (no pure black, no `#131A33`, no CSS keyword `navy`, no external CDN URLs).
 - [ ] Commits signed off (`git commit -s`, DCO).
 
 ## Proof Commands
@@ -18,4 +18,7 @@
 python3 04_tools/voice_lint.py --self-test
 python3 04_tools/check_repo_integrity.py --self-test
 python3 04_tools/check_repo_integrity.py
+bash .claude/hooks/ac-check-voice.sh --self-test
+bash .claude/hooks/ac-guard-bypass.sh --self-test
+bash .githooks/pre-commit --self-test
 ```
