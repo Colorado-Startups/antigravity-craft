@@ -17,7 +17,7 @@
 ## Roadmap sequence
 
 1. **Done:** Repository, CC0 1.0 licensing, renamed `ac-*` hooks, `check_repo_integrity.py`, Bastion CI (`v7.2.0`), ruleset `#30667345`, Project Board #67 (14 cards), Discussions `#3` to `#6`, Issues `#7` to `#10`.
-2. **Next PR:** `01_vision/` (5 docs), `02_challenges/` (`CH-01` to `CH-10`), and full 8-page visual `wiki/`.
+2. **Done (`docs/vision-challenges-and-wiki`):** `01_vision/` (5 docs), `02_challenges/` (`CH-01` to `CH-10`), and full 8-page visual `wiki/`.
 3. **Next (Board #67 `P0`):** `03_hardware/` Combined Benchtop Kit CAD (`build123d`), EAD ionic-wind model, and torsion-balance error-budget simulator.
 4. **Next (Board #67 `P1`):** YBCO/MHD reality-check starter, vendored Three.js `0.170.0` `viewer/` + `pages.yml`, headless Blender pipeline + `provenance.json`, HV/ozone/LN2 safety interlock spec.
 5. **Ideas (Board #67 `P2`/`P3`):** Acoustic-metamaterial test protocol, FAA Part 107 / Part 194 SFAR roadmap, open telemetry schema, containerized OpenFOAM/SU2 cloud CFD, MHD trade study, GR metric review.
