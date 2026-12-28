@@ -6,7 +6,7 @@ Public excitement around "antigravity" and "warp drives" routinely confuses peer
 
 ## Current State
 
-Clock 1 bounds: **CERN ALPHA-g** (*Nature* Sept 2023) measured `g_bar = 0.75 +/- 0.13 (stat+syst) +/- 0.16 (sim) g` (antimatter falls downward); **JILA** measured millimeter-scale gravitational redshift (`7.6e-21`, *Nature* 2022); **TU Dresden** established nanonewton null bounds against exotic EM-gravity couplings. Clock 3 GR theory: **Bobrick & Martire (2021)** and **Fuchs et al. (2024)** formulated subluminal positive-energy warp metrics in *Classical and Quantum Gravity*; **Lentz (2021)** proposed positive-energy solitons, **explicitly countered** by **Santiago, Schuster & Visser (*Phys. Rev. D*, 2022)** proving generic warp drives including Lentz-class solitons still violate null/weak energy conditions across all timelike observers.
+Clock 1 bounds: **CERN ALPHA-g** (*Nature* Sept 2023) measured `g_bar = 0.75 +/- 0.13 (stat+syst) +/- 0.16 (sim) g` (antimatter falls downward); **JILA** measured millimeter-scale gravitational redshift (`7.6e-21`, *Nature* 2022); **TU Dresden** established nanonewton null bounds against exotic EM-gravity couplings. Clock 3 GR theory: **Bobrick & Martire (2021)** and **Fuchs et al. (2024)** formulated subluminal positive-energy warp metrics in *Classical and Quantum Gravity*; **Lentz (2021)** proposed positive-energy solitons, **explicitly countered** by **Santiago, Schuster & Visser (*Phys. Rev. D*, 2022)** proving generic warp drives including Lentz-class solitons still fail to satisfy null/weak energy conditions for all timelike observers.
 
 ## Target Goal
 

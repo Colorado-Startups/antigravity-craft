@@ -2,7 +2,7 @@
 
 - **Initialized:** `2026-12-27`
 - **Region:** [Graviton Upland](https://github.com/Colorado-Startups/graviton-upland) *(formerly Aero Plateau; live hub [`aeroplateau.co`](https://aeroplateau.co))*
-- **Project Board:** [Project Board #67](https://github.com/orgs/Colorado-Startups/projects/67) (14 mini-plan cards)
+- **Project Board:** [Project Board #67](https://github.com/orgs/Colorado-Startups/projects/67) (15 mini-plan cards)
 - **v1 Hardware Starter Priority:** Combined Benchtop Kit (EAD ionic-wind thruster + open torsion-balance null-test rig + modular YBCO flux-pinning bay)
 - **Bench demonstrator goal:** Reproducible low-cost Faraday-shielded torsion balance and open null-result measurement protocol paired with a safe, interlocked benchtop EHD thruster.
 - **Licensing:** `CC0 1.0` (docs, specs, CAD, 3D) and `CC0 1.0 OR 0BSD` (code); third-party notices in [`../LICENSING.md`](../LICENSING.md)
@@ -16,7 +16,7 @@
 
 ## Roadmap sequence
 
-1. **Done:** Repository, CC0 1.0 licensing, renamed `ac-*` hooks, `check_repo_integrity.py`, Bastion CI (`v7.2.0`), ruleset `#30667345`, Project Board #67 (14 cards), Discussions `#3` to `#6`, Issues `#7` to `#10`.
+1. **Done:** Repository, CC0 1.0 licensing, renamed `ac-*` hooks, `check_repo_integrity.py`, Bastion CI (`v7.2.0`), ruleset `#30667345`, Project Board #67 (15 cards), Discussions `#3` to `#6`, open Issues `#8`, `#9`, `#10`, `#14`.
 2. **Done (`docs/vision-challenges-and-wiki`):** `01_vision/` (5 docs), `02_challenges/` (`CH-01` to `CH-10`), and full 8-page visual `wiki/`.
 3. **Next (Board #67 `P0`):** `03_hardware/` Combined Benchtop Kit CAD (`build123d`), EAD ionic-wind model, and torsion-balance error-budget simulator.
 4. **Next (Board #67 `P1`):** YBCO/MHD reality-check starter, vendored Three.js `0.170.0` `viewer/` + `pages.yml`, headless Blender pipeline + `provenance.json`, HV/ozone/LN2 safety interlock spec.

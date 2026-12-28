@@ -23,9 +23,9 @@ flowchart TB
 
 ## Live surfaces
 
-- **Project Board #67 (14 mini-plan cards):** [github.com/orgs/Colorado-Startups/projects/67](https://github.com/orgs/Colorado-Startups/projects/67)
+- **Project Board #67 (15 mini-plan cards):** [github.com/orgs/Colorado-Startups/projects/67](https://github.com/orgs/Colorado-Startups/projects/67)
 - **Discussions (#3 to #6):** [github.com/Colorado-Startups/antigravity-craft/discussions](https://github.com/Colorado-Startups/antigravity-craft/discussions)
-- **Bounded Issues (#7 to #10):** [github.com/Colorado-Startups/antigravity-craft/issues](https://github.com/Colorado-Startups/antigravity-craft/issues)
+- **Bounded Issues (#8 to #10, #14):** [github.com/Colorado-Startups/antigravity-craft/issues](https://github.com/Colorado-Startups/antigravity-craft/issues)
 - **Parent Region Repo:** [Colorado-Startups/graviton-upland](https://github.com/Colorado-Startups/graviton-upland)
 
 ---
