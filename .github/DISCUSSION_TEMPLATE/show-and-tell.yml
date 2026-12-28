@@ -1,0 +1,9 @@
+title: "[Showcase] "
+body:
+  - type: textarea
+    id: work
+    attributes:
+      label: What You Built (Benchtop Rig, Open CAD/CFD, 3D Vision, or Null Run)
+      description: Share measurements (including clean null results), safety checks, open tools used (build123d, FreeCAD, OpenFOAM, SU2, Blender), and CC0 compatibility.
+    validations:
+      required: true

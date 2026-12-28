@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Local build outputs and heavy CAD/CFD/3D intermediates
+build/
+_pages/
+*.log
+local/
+**/*.glb
+**/*.blend
+**/*.stl
+**/*.step
+**/*.stp
+**/*.foam
+**/*.vtu
+03_hardware/**/*.h5
