@@ -10,14 +10,16 @@ venv/
 .vscode/
 .idea/
 
-# Local build outputs
+# Local build outputs and heavy CAD/CFD/3D intermediates
+build/
 _pages/
 *.log
 local/
-
-# Heavy generated hardware / 3D intermediates (commit intentional curated releases only)
-03_hardware/**/*.gds
-03_hardware/**/*.oas
-03_hardware/**/*.stl
-03_hardware/**/*.step
+**/*.glb
+**/*.blend
+**/*.stl
+**/*.step
+**/*.stp
+**/*.foam
+**/*.vtu
 03_hardware/**/*.h5
