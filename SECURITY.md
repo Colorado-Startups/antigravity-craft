@@ -18,7 +18,7 @@ If you spot a committed secret, report its path without pasting its value. We tr
 
 ## Physical lab safety
 
-This project covers high-voltage (20 to 40 kV DC) electroaerodynamic rigs, ozone/NOx generation, and 77 K liquid nitrogen cryogenics. Every hardware spec enforces documented interlocks, current-limited supplies, bleed resistors, ventilation, oxygen-depletion monitoring, and pressure-relief warnings. Report safety hazards immediately via private advisory or a bounded bug Issue.
+This project covers high-voltage (20 to 40 kV DC) electroaerodynamic rigs, ozone/NOx generation, and 77 K liquid nitrogen cryogenics. Every hardware spec enforces documented interlocks, current-limited supplies, bleed resistors, ventilation, oxygen-depletion monitoring, and pressure-relief warnings. Report safety hazards immediately via [GitHub private vulnerability reporting](https://github.com/Colorado-Startups/antigravity-craft/security/advisories/new) or email **paul@coloradostartups.org** (do not open a public issue).
 
 ## Controls in place
 
