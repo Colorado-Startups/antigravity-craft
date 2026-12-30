@@ -21,6 +21,12 @@ jobs:
         python3 04_tools/voice_lint.py --self-test
         python3 04_tools/check_repo_integrity.py --self-test
         python3 04_tools/check_repo_integrity.py
+        python3 -m py_compile 03_hardware/mechanical_cad/craft_chassis.py 03_hardware/propulsion_sim/ead_and_torsion_sim.py 03_hardware/cryo_mhd/ybco_mhd_reality_check.py 05_3d_vision/blender/generate_craft_scenes.py
+        python3 03_hardware/mechanical_cad/craft_chassis.py --dry-run
+        python3 03_hardware/propulsion_sim/ead_and_torsion_sim.py --self-test
+        python3 03_hardware/propulsion_sim/ead_and_torsion_sim.py --dry-run
+        python3 03_hardware/cryo_mhd/ybco_mhd_reality_check.py --dry-run
+        python3 05_3d_vision/blender/generate_craft_scenes.py --dry-run
         bash .claude/hooks/ac-check-voice.sh --self-test
         bash .claude/hooks/ac-guard-bypass.sh --self-test
         bash .githooks/pre-commit --self-test

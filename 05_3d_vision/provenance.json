@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "asset": "05_3d_vision/blender/generate_craft_scenes.py",
+      "tool": "Blender 4.x Python (procedural)",
+      "license": "CC0-1.0 OR 0BSD",
+      "ai_generated": false,
+      "source_notes": "Original procedural geometry script for Colorado-Startups/antigravity-craft using the #001970 brand ink floor palette."
+    },
+    {
+      "asset": "03_hardware/mechanical_cad/craft_chassis.py",
+      "tool": "build123d (parametric CAD-as-code)",
+      "license": "CC0-1.0 OR 0BSD",
+      "ai_generated": false,
+      "source_notes": "Original parametric envelope definitions for the 180 x 180 x 120 mm benchtop_core lab kit, personal_silent_craft, and regional_field_craft."
+    },
+    {
+      "asset": "03_hardware/propulsion_sim/ead_and_torsion_sim.py",
+      "tool": "Python 3 stdlib simulation",
+      "license": "CC0-1.0 OR 0BSD",
+      "ai_generated": false,
+      "source_notes": "Original 1D EAD ionic-wind model (0.0 N in vacuum), Faraday torsion-balance null-test error budget, and HV/OSHA-ozone/LN2 safety checks."
+    },
+    {
+      "asset": "03_hardware/cryo_mhd/ybco_mhd_reality_check.py",
+      "tool": "Python 3 stdlib simulation",
+      "license": "CC0-1.0 OR 0BSD",
+      "ai_generated": false,
+      "source_notes": "Original YBCO/REBCO 77 K flux-pinning magnetic pressure and atmospheric MHD Lorentz-lift Joule power-floor reality check."
+    }
+  ]
+}
