@@ -11,6 +11,7 @@
 ---
 
 **Live Links**
+- [Interactive 3D Explorer](https://colorado-startups.github.io/antigravity-craft/)
 - [Project Board #67](https://github.com/orgs/Colorado-Startups/projects/67)
 - [Discussions](https://github.com/Colorado-Startups/antigravity-craft/discussions)
 - [Issues](https://github.com/Colorado-Startups/antigravity-craft/issues)
