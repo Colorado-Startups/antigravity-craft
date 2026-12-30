@@ -1,7 +1,7 @@
 # Antigravity Craft Master Plan
 
 - **Initialized:** `2026-12-27`
-- **Region:** [Graviton Upland](https://github.com/Colorado-Startups/graviton-upland) *(formerly Aero Plateau; live hub [`aeroplateau.co`](https://aeroplateau.co))*
+- **Region:** [Graviton Upland](https://github.com/Colorado-Startups/graviton-upland) (live hub [`graviton-upland.coloradostartups.org`](https://graviton-upland.coloradostartups.org))
 - **Project Board:** [Project Board #67](https://github.com/orgs/Colorado-Startups/projects/67) (15 mini-plan cards)
 - **v1 Hardware Starter Priority:** Combined Benchtop Kit (EAD ionic-wind thruster + open torsion-balance null-test rig + modular YBCO flux-pinning bay)
 - **Bench demonstrator goal:** Reproducible low-cost Faraday-shielded torsion balance and open null-result measurement protocol paired with a safe, interlocked benchtop EHD thruster.

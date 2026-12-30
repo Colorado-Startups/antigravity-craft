@@ -2,7 +2,7 @@
 
 Curated, dated tracker of verified breakthroughs, Colorado anchors, open-source tools, and theoretical papers informing Antigravity Craft (checked `2026-12-27`). Flag stale entries with a [Fact Correction Issue](https://github.com/Colorado-Startups/antigravity-craft/issues/new?template=2-fact-correction.yml).
 
-## Colorado and Graviton Upland *(formerly Aero Plateau)*
+## Colorado and Graviton Upland
 
 | Institution / Anchor | Verified Role (checked `2026-12-27`) | Boundary | Clock | Primary Source |
 | --- | --- | --- | --- | --- |
