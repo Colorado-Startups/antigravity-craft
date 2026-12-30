@@ -16,6 +16,7 @@ flowchart TB
 
 | Surface | Link | What lives there |
 | --- | --- | --- |
+| **3D Explorer** | [Interactive 3D Explorer](https://colorado-startups.github.io/antigravity-craft/) | Zero-CDN Three.js `0.170.0` viewer for Benchtop Core, Personal Silent Craft, and Regional Field Craft (deployed via `pages.yml`) |
 | **Project Board** | [Project #67 ("Antigravity Craft")](https://github.com/orgs/Colorado-Startups/projects/67) | 15 session-sized mini-plans for features, hardware starters, 3D viewer, and research (`Ideas`, `Next`, `Doing`, `Done`) |
 | **GitHub Discussions** | [Discussions (#3 to #6)](https://github.com/Colorado-Startups/antigravity-craft/discussions) | Architecture debates, global research watch, null-test logs, and sci-fi concepts |
 | **GitHub Issues** | [Issues (#8 to #10, #14)](https://github.com/Colorado-Startups/antigravity-craft/issues) | Bounded bugs, fact corrections, and quick fixes only (off-board) |
@@ -39,9 +40,11 @@ We keep what operates today strictly separate from what is piloting now, what li
 | `00_project_system/` | Master plan (`MASTER_PLAN.md`), work ledger (`tasks.md`), and lifecycle (`task_protocol.md`) |
 | `01_vision/` | Architecture, Three Clocks, Falsifiability & Null-Test Standard, Global Research Atlas, Sci-Fi Archive |
 | `02_challenges/` | Ten Grand Challenges (`CH-01` to `CH-10`) with mandatory Null-Test & Safety Gates |
+| `03_hardware/` | Parametric `build123d` CAD (`craft_chassis.py`), stdlib EAD & torsion-balance simulator (`ead_and_torsion_sim.py`), and YBCO/MHD reality check (`ybco_mhd_reality_check.py`) |
 | `04_tools/` | Standard-library voice lint, integrity/ink-floor/CSS-`navy`/CDN/footer/dash checker |
+| `05_3d_vision/` | Headless procedural Blender GLB pipeline (`generate_craft_scenes.py`) and CI-checked `provenance.json` |
+| `viewer/` | Zero-CDN interactive Three.js `0.170.0` 3D Explorer (MIT vendored; deployed by `.github/workflows/pages.yml`) |
 | `wiki/` | Source Markdown for the GitHub Wiki (mirrored automatically via `.github/workflows/wiki.yml`) |
-| Board #67 | Queued implementation mini-plans for `03_hardware/`, `05_3d_vision/`, and the vendored Three.js `viewer/` |
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before your first pull request.
 
