@@ -2,7 +2,7 @@
 
 **True gravitational shielding and negative-mass antigravity are unproven in physics today.** Past claims including the EMDrive, vacuum Biefeld-Brown electrogravitics, Podkletnov spinning-superconductor gravity shielding, and Mach-Effect Thrusters failed independent replication (and the IVO Quantum Drive has unreplicated ground claims; its Nov 2023 BARRY-1 host satellite suffered power failure in Feb 2024 before drive turn-on).
 
-**Antigravity Craft** is **[Graviton Upland](https://github.com/Colorado-Startups/graviton-upland)** 's public open-source project to design **silent, solid-state, field-propulsion flying craft** with zero noisy propellers or jet turbines, built under **ironclad Three-Clock and Null-Test Scientific Honesty**. We pair real zero-moving-parts flight hardware you can build and measure today with rigorous, falsifiable 10 to 20+ year field-propulsion and frontier-gravity grand challenges.
+**Antigravity Craft** is **[Graviton Upland](https://github.com/Colorado-Startups/graviton-upland)**'s public open-source project to design **silent, solid-state, field-propulsion flying craft** with zero noisy propellers or jet turbines, built under **ironclad Three-Clock and Null-Test Scientific Honesty**. We pair real zero-moving-parts flight hardware you can build and measure today with rigorous, falsifiable 10 to 20+ year field-propulsion and frontier-gravity grand challenges.
 
 ```mermaid
 flowchart TB
