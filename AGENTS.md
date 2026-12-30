@@ -2,7 +2,7 @@
 
 Canonical guide for AI coding agents and automated contributors working in `Colorado-Startups/antigravity-craft`. [`CLAUDE.md`](CLAUDE.md) points here.
 
-Parent region: **[Graviton Upland](https://github.com/Colorado-Startups/graviton-upland)** *(formerly Aero Plateau; live hub at [`aeroplateau.co`](https://aeroplateau.co))*.
+Parent region: **[Graviton Upland](https://github.com/Colorado-Startups/graviton-upland)** (live hub at [`graviton-upland.coloradostartups.org`](https://graviton-upland.coloradostartups.org)).
 
 ## Precedence
 
@@ -19,7 +19,7 @@ Parent region: **[Graviton Upland](https://github.com/Colorado-Startups/graviton
 3. **Never invent a figure, institution, status, or quote.** Cite a verified dated source or label the number a goal or horizon target.
 4. **Keep the three clocks apart.** Clock 1 (operating today, 2026), Clock 2 (piloting or standing up, 2026 to 2028), and Clock 3 (5 to 20+ year horizon) never blur.
 5. **Mandatory null-test and safety gates.** Solid-state ion-wind (EHD) pushes against air molecules and produces zero thrust in vacuum. Every exotic propulsion claim requires a conservation-of-momentum audit and null-test budget. Hardware specs must document HV (20 to 40 kV DC) interlocks, OSHA ozone `0.1 ppm` 8-hr TWA / NIOSH `0.1 ppm` ceiling monitoring, 77 K LN2 oxygen-depletion ventilation and pressure relief, and FAA Part 107 / Part 194 SFAR No. 120 compliance.
-6. **Canonical Colorado Startups Brand palette.** `#001970` is the darkest ink floor anywhere in `viewer/` and rendered docs. Never use `#000`, `#000000`, `#000f`, `rgb(0,0,0)`, `black`, `#131A33`, or the CSS keyword `navy` (which resolves to `#000080`). On light grounds (`#FFFFFF`, `#F6F7FB`), use Red Rocks glow `#FD7276` for graphics/fills (`#001970` text on it at 5.71:1), State Red ink `#C3002F` (6.25:1 on white) for AA accent text/buttons, Violet Deep `#5636D6`, and Gold Deep `#8A6212`.
+6. **Canonical Colorado Startups Brand palette (`brand@v6.1.0`, Decisions 152 and 153).** `#001970` is the darkest ink floor anywhere in `viewer/` and rendered docs. Never use `#000`, `#000000`, `#000f`, `rgb(0,0,0)`, `black`, `#131A33`, or the CSS keyword `navy` (which resolves to `#000080`). On light grounds (`#FFFFFF`, `#F6F7FB`), use Red Rocks glow `#FD7276` for graphics/fills (`#001970` text on it at 5.71:1), State Red ink `#C3002F` (6.25:1 on white) for AA accent text/buttons, Violet Deep `#5636D6`, and Gold Deep `#8A6212`.
 7. **Required footer lines.** Every public landing surface (`README.md`, `wiki/Home.md`, and future `viewer/index.html`) ends with `"a Colorado Startups project"` followed by `"A joint effort with Colorado Compute"`. Never call them a coalition or merge their marks.
 8. **Cloud-first compute and $0 spend.** Keep heavy `build123d`, `FreeCAD`, `OpenFOAM`, `SU2`, and Blender Cycles jobs off local laptops; wire them into `.github/cloud-test.json`. Defer paid Meshy credits per Brand ToS 2.6. Spend `$0` across all lanes.
 

@@ -1,6 +1,6 @@
 # Antigravity Craft Architecture
 
-Three modular physical tiers powered by one shared **Open Propulsion & Null-Test Lab Core**, designed under strict Three-Clock Scientific Honesty for **[Graviton Upland](https://github.com/Colorado-Startups/graviton-upland)** *(formerly Aero Plateau; live hub [`aeroplateau.co`](https://aeroplateau.co))*.
+Three modular physical tiers powered by one shared **Open Propulsion & Null-Test Lab Core**, designed under strict Three-Clock Scientific Honesty for **[Graviton Upland](https://github.com/Colorado-Startups/graviton-upland)** (live hub [`graviton-upland.coloradostartups.org`](https://graviton-upland.coloradostartups.org)).
 
 ```mermaid
 flowchart TB

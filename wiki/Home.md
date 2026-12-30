@@ -1,6 +1,6 @@
 # Antigravity Craft Wiki
 
-**True gravitational shielding and negative-mass antigravity are unproven in physics today.** Welcome to the community wiki for **Antigravity Craft**, the open-source joint project of **[Graviton Upland](https://github.com/Colorado-Startups/graviton-upland)** *(formerly Aero Plateau; live hub [`aeroplateau.co`](https://aeroplateau.co))*.
+**True gravitational shielding and negative-mass antigravity are unproven in physics today.** Welcome to the community wiki for **Antigravity Craft**, the open-source joint project of **[Graviton Upland](https://github.com/Colorado-Startups/graviton-upland)** (live hub [`graviton-upland.coloradostartups.org`](https://graviton-upland.coloradostartups.org)).
 
 ```mermaid
 flowchart TB

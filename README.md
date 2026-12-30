@@ -2,7 +2,7 @@
 
 **True gravitational shielding and negative-mass antigravity are unproven in physics today.** Past claims including the EMDrive, vacuum Biefeld-Brown electrogravitics, Podkletnov spinning-superconductor gravity shielding, and Mach-Effect Thrusters failed independent replication (and the IVO Quantum Drive has unreplicated ground claims; its Nov 2023 BARRY-1 host satellite suffered power failure in Feb 2024 before drive turn-on).
 
-**Antigravity Craft** is **[Graviton Upland](https://github.com/Colorado-Startups/graviton-upland)** *(formerly Aero Plateau)*'s public open-source project to design **silent, solid-state, field-propulsion flying craft** with zero noisy propellers or jet turbines, built under **ironclad Three-Clock and Null-Test Scientific Honesty**. We pair real zero-moving-parts flight hardware you can build and measure today with rigorous, falsifiable 10 to 20+ year field-propulsion and frontier-gravity grand challenges.
+**Antigravity Craft** is **[Graviton Upland](https://github.com/Colorado-Startups/graviton-upland)** 's public open-source project to design **silent, solid-state, field-propulsion flying craft** with zero noisy propellers or jet turbines, built under **ironclad Three-Clock and Null-Test Scientific Honesty**. We pair real zero-moving-parts flight hardware you can build and measure today with rigorous, falsifiable 10 to 20+ year field-propulsion and frontier-gravity grand challenges.
 
 ```mermaid
 flowchart TB
@@ -20,7 +20,7 @@ flowchart TB
 | **GitHub Discussions** | [Discussions (#3 to #6)](https://github.com/Colorado-Startups/antigravity-craft/discussions) | Architecture debates, global research watch, null-test logs, and sci-fi concepts |
 | **GitHub Issues** | [Issues (#8 to #10, #14)](https://github.com/Colorado-Startups/antigravity-craft/issues) | Bounded bugs, fact corrections, and quick fixes only (off-board) |
 | **Wiki** | [Wiki](https://github.com/Colorado-Startups/antigravity-craft/wiki) | Visual onboarding, falsifiability standard, research atlas, and grand challenges (mirrored via `wiki.yml`) |
-| **Parent Region** | [Colorado-Startups/graviton-upland](https://github.com/Colorado-Startups/graviton-upland) | Graviton Upland *(formerly Aero Plateau)*, live domain [`aeroplateau.co`](https://aeroplateau.co) |
+| **Parent Region** | [Colorado-Startups/graviton-upland](https://github.com/Colorado-Startups/graviton-upland) | Graviton Upland, live hub [`graviton-upland.coloradostartups.org`](https://graviton-upland.coloradostartups.org) |
 
 ## Three clocks (honesty first)
 
